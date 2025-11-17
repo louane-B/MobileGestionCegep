@@ -1,0 +1,121 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\louan\\Documents\\MobileGestionCegep\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6B438D16-04BF-4CBA-A965-3FE5680C49CA}|MobileGestionCegep\\MobileGestionCegep.csproj|c:\\users\\louan\\documents\\mobilegestioncegep\\mobilegestioncegep\\vues\\departementdetailsactivity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B438D16-04BF-4CBA-A965-3FE5680C49CA}|MobileGestionCegep\\MobileGestionCegep.csproj|solutionrelative:mobilegestioncegep\\vues\\departementdetailsactivity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B438D16-04BF-4CBA-A965-3FE5680C49CA}|MobileGestionCegep\\MobileGestionCegep.csproj|c:\\users\\louan\\documents\\mobilegestioncegep\\mobilegestioncegep\\controleurs\\cegepcontroleur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B438D16-04BF-4CBA-A965-3FE5680C49CA}|MobileGestionCegep\\MobileGestionCegep.csproj|solutionrelative:mobilegestioncegep\\controleurs\\cegepcontroleur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B438D16-04BF-4CBA-A965-3FE5680C49CA}|MobileGestionCegep\\MobileGestionCegep.csproj|c:\\users\\louan\\documents\\mobilegestioncegep\\mobilegestioncegep\\vues\\cegepdetailsactivity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B438D16-04BF-4CBA-A965-3FE5680C49CA}|MobileGestionCegep\\MobileGestionCegep.csproj|solutionrelative:mobilegestioncegep\\vues\\cegepdetailsactivity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 14,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:135:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:136:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:137:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:138:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CegepDetailsActivity.cs",
+              "DocumentMoniker": "C:\\Users\\louan\\Documents\\MobileGestionCegep\\MobileGestionCegep\\Vues\\CegepDetailsActivity.cs",
+              "RelativeDocumentMoniker": "MobileGestionCegep\\Vues\\CegepDetailsActivity.cs",
+              "ToolTip": "C:\\Users\\louan\\Documents\\MobileGestionCegep\\MobileGestionCegep\\Vues\\CegepDetailsActivity.cs",
+              "RelativeToolTip": "MobileGestionCegep\\Vues\\CegepDetailsActivity.cs",
+              "ViewState": "AgIAAIoAAAAAAAAAAAAowGwAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T14:21:52.182Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DepartementDetailsActivity.cs",
+              "DocumentMoniker": "C:\\Users\\louan\\Documents\\MobileGestionCegep\\MobileGestionCegep\\Vues\\DepartementDetailsActivity.cs",
+              "RelativeDocumentMoniker": "MobileGestionCegep\\Vues\\DepartementDetailsActivity.cs",
+              "ToolTip": "C:\\Users\\louan\\Documents\\MobileGestionCegep\\MobileGestionCegep\\Vues\\DepartementDetailsActivity.cs",
+              "RelativeToolTip": "MobileGestionCegep\\Vues\\DepartementDetailsActivity.cs",
+              "ViewState": "AgIAAGUAAAAAAAAAAAAUwHgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T13:44:22.181Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CegepControleur.cs",
+              "DocumentMoniker": "C:\\Users\\louan\\Documents\\MobileGestionCegep\\MobileGestionCegep\\Controleurs\\CegepControleur.cs",
+              "RelativeDocumentMoniker": "MobileGestionCegep\\Controleurs\\CegepControleur.cs",
+              "ToolTip": "C:\\Users\\louan\\Documents\\MobileGestionCegep\\MobileGestionCegep\\Controleurs\\CegepControleur.cs",
+              "RelativeToolTip": "MobileGestionCegep\\Controleurs\\CegepControleur.cs",
+              "ViewState": "AgIAAMEAAAAAAAAAAAAowAcAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T21:02:46.806Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

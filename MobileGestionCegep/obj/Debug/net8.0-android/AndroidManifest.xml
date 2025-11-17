@@ -17,6 +17,7 @@
     </activity>
     <activity android:label="@strings/app_name" android:name="crc6448bd4e9718b450a3.CegepDetailsActivity" />
     <activity android:label="@string/app_name" android:name="crc6448bd4e9718b450a3.CegepModifierActivity" />
+    <activity android:label="@strings/app_name" android:name="crc6448bd4e9718b450a3.DepartementDetailsActivity" />
     <activity android:exported="true" android:name="crc648316b0a9aa8cfd61.BrowserTabActivity" />
     <activity android:exported="true" android:name="microsoft.identity.client.AuthenticationActivity" />
     <activity android:configChanges="orientation|screenSize" android:exported="false" android:name="crc64ed1888fb4925e3b7.AuthenticationAgentActivity" />

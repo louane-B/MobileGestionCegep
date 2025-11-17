@@ -138,20 +138,14 @@ namespace AndroidCegep2024.Vues
                 case Resource.Id.Supprimer:
                     try
                     {
-                        AlertDialog.Builder builder = new AlertDialog.Builder(this);
-                        builder.SetPositiveButton("Oui", (send, args) =>
+                        DialoguesUtils.AfficherMessageOuiNon(this, "Suppression", "Voulez-vous vraiment supprimer le Cégep ?", (resultat) =>
                         {
-                            CegepControleur.Instance.SupprimerCegep(leCegep.Nom);
-                            Finish();
-                        });
-                        builder.SetNegativeButton("Non", (send, args) =>
-                        {
-                        });
-                        AlertDialog dialog = builder.Create();
-                        dialog.SetTitle("Suppression");
-                        dialog.SetMessage("Voulez-vous vraiment supprimer le Cégep ?");
-                        dialog.Window.SetGravity(GravityFlags.Bottom);
-                        dialog.Show();
+                            if (resultat)
+                            {
+                                CegepControleur.Instance.SupprimerCegep(leCegep.Nom);
+                                Finish();
+                            }
+                        });                
                     }
                     catch (Exception ex)
                     {

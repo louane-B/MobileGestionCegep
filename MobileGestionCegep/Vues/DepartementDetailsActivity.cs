@@ -2,6 +2,7 @@
 using Android.Views;
 using AndroidCegep2024.Controleurs;
 using AndroidCegep2024.DTOs;
+using AndroidCegep2024.Modeles;
 using AndroidCegep2024.Utils;
 using MobileGestionCegep;
 
@@ -107,14 +108,26 @@ namespace AndroidCegep2024.Vues
                 case Resource.Id.Supprimer:
                     try
                     {
-                        AlertDialog.Builder builder = new AlertDialog.Builder(this);
-                        builder.SetPositiveButton("Oui", (send, args) =>
+                        DialoguesUtils.AfficherMessageOuiNon(this, "Suppression", "Voulez-vous vraiment supprimer le Département ?", (resultat) =>
                         {
-                            CegepControleur.Instance.SupprimerDepartement(paramNomCegep, paramNomDepartement);
-
-                        })
+                            if (resultat)
+                            {
+                                CegepControleur.Instance.SupprimerDepartement(paramNomCegep, paramNomDepartement);
+                                Finish();
+                            }
+                        });
                     }
+                    catch (Exception ex)
+                    {
+                        DialoguesUtils.AfficherMessageOK(this, "Erreur", ex.Message);
+                    }
+                    break;
+
+                case Resource.Id.Retour:
+                    Finish();
+                    break;
             }
+            return base.OnContextItemSelected(item);
         }
     }
 }

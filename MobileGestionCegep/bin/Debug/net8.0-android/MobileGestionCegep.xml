@@ -1494,18 +1494,27 @@
         </member>
         <member name="M:AndroidCegep2024.Utils.DialoguesUtils.AfficherToasts(Android.App.Activity,System.String)">
             <summary>
-            
+            Méthoder permettant d'afficher un message éphémère...
             </summary>
-            <param name="sender"></param>
-            <param name="message"></param>
+            <param name="sender">L'Acitivité parente.</param>
+            <param name="message">Le message.</param>
         </member>
         <member name="M:AndroidCegep2024.Utils.DialoguesUtils.AfficherMessageOK(Android.App.Activity,System.String,System.String)">
             <summary>
-            
+            Méthode permettant d'afficher un message OK.
             </summary>
-            <param name="sender"></param>
-            <param name="titre"></param>
-            <param name="message"></param>
+            <param name="sender">L'Acitivité parente.</param>
+            <param name="titre">Le titre.</param>
+            <param name="message">Le message.</param>
+        </member>
+        <member name="M:AndroidCegep2024.Utils.DialoguesUtils.AfficherMessageOuiNon(Android.App.Activity,System.String,System.String,System.Action{System.Boolean})">
+            <summary>
+            Méthode permettant d'afficher un message Oui Non.
+            </summary>
+            <param name="sender">L'activité parente.</param>
+            <param name="titre">Le titre.</param>
+            <param name="question">La question.</param>
+            <param name="callback">La méthode callback.</param>
         </member>
         <member name="T:AndroidCegep2024.Vues.CegepActivity">
             <summary>
@@ -1754,6 +1763,62 @@
             <summary>
             Classe de type Activité pour la gestion d'un Departement.
             </summary>
+        </member>
+        <member name="F:AndroidCegep2024.Vues.DepartementDetailsActivity.paramNomCegep">
+            <summary>
+            Attribut représentant le paramètre reçut de l'activité précédente.
+            </summary>
+        </member>
+        <member name="F:AndroidCegep2024.Vues.DepartementDetailsActivity.paramNomDepartement">
+            <summary>
+            Attribut représentant le paramètre reçut de l'activité précédente.
+            </summary>
+        </member>
+        <member name="F:AndroidCegep2024.Vues.DepartementDetailsActivity.leDepartement">
+            <summary>
+            Attribut représentant le DTO du Departement.
+            </summary>
+        </member>
+        <member name="F:AndroidCegep2024.Vues.DepartementDetailsActivity.lblNomDepartement">
+            <summary>
+            Attribut représentant l'étiquette pour l'affichage du nom du Departement.
+            </summary>
+        </member>
+        <member name="F:AndroidCegep2024.Vues.DepartementDetailsActivity.lblNoDepartement">
+            <summary>
+            Attribut représentant l'étiquette pour l'affichage du numéros du Departement.
+            </summary>
+        </member>
+        <member name="F:AndroidCegep2024.Vues.DepartementDetailsActivity.lblDescriptionDepartement">
+            <summary>
+            Attribut représentant l'étiquette pour l'affichage de la Description du Departement.
+            </summary>
+        </member>
+        <member name="M:AndroidCegep2024.Vues.DepartementDetailsActivity.OnCreate(Android.OS.Bundle)">
+            <summary>
+            Méthode de service appelée lors de la création de l'activité.
+            </summary>
+            <param name="savedInstanceState">Etat de l'activité.</param>
+        </member>
+        <member name="M:AndroidCegep2024.Vues.DepartementDetailsActivity.OnResume">
+            <summary>
+            Méthode de service appelée lors du retour en avant plan de l'activité.
+            </summary>
+        </member>
+        <member name="M:AndroidCegep2024.Vues.DepartementDetailsActivity.RafraichirInterfaceDonnees">
+            <summary>
+            Méthode permettant de raffraichir les informations du Departement ...
+            </summary>
+        </member>
+        <member name="M:AndroidCegep2024.Vues.DepartementDetailsActivity.OnCreateOptionsMenu(Android.Views.IMenu)">
+            <summary>Méthode de service permettant d'initialiser le menu de l'activité principale.</summary>
+            <param name="menu">Le menu à construire.</param>
+            <returns>Retourne True si l'optionMenu est bien créé.</returns>
+        </member>
+        <member name="M:AndroidCegep2024.Vues.DepartementDetailsActivity.OnOptionsItemSelected(Android.Views.IMenuItem)">
+            <summary>Méthode de service permettant de capter l'évènement exécuté lors d'un choix dans le menu.</summary>
+            <param name="item">L'item selectionner.</param>
+            <returns>Retourne si une option à été sélectionné avec succès.</returns>
         </member>
     </members>
 </doc>

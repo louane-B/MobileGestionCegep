@@ -25,7 +25,7 @@ namespace AndroidCegep2024.DAOs
         /// </summary>
         protected Repository()
         {
-            connexion = new SqlConnection("Server = tcp:kevthecg.database.windows.net, 1433; Initial Catalog = Cegep; Persist Security Info = False; User ID = kevthecg; Password =UJk565fSdhd8S7; MultipleActiveResultSets = False; Encrypt = True; TrustServerCertificate = False; Connection Timeout = 30;");
+            connexion = new SqlConnection("Server = tcp:2432463.database.windows.net, 1433; Initial Catalog = Cegep; Persist Security Info = False; User ID = E2432463; Password =hWDLI6Y0Pd01; MultipleActiveResultSets = False; Encrypt = True; TrustServerCertificate = False; Connection Timeout = 30;");
             //connexion = new SqlConnection(@"Server=tcp:10.172.80.143,1433;Initial Catalog=Cegep;User ID=keven;Password=kevenkevenkeven;TrustServerCertificate=True;");
         }
 

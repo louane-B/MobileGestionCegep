@@ -3,16 +3,28 @@
   "WorkspaceRootPath": "C:\\Users\\louan\\Documents\\MobileGestionCegep\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{6B438D16-04BF-4CBA-A965-3FE5680C49CA}|MobileGestionCegep\\MobileGestionCegep.csproj|c:\\users\\louan\\documents\\mobilegestioncegep\\mobilegestioncegep\\daos\\cegeprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B438D16-04BF-4CBA-A965-3FE5680C49CA}|MobileGestionCegep\\MobileGestionCegep.csproj|solutionrelative:mobilegestioncegep\\daos\\cegeprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B438D16-04BF-4CBA-A965-3FE5680C49CA}|MobileGestionCegep\\MobileGestionCegep.csproj|c:\\users\\louan\\documents\\mobilegestioncegep\\mobilegestioncegep\\daos\\departementrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B438D16-04BF-4CBA-A965-3FE5680C49CA}|MobileGestionCegep\\MobileGestionCegep.csproj|solutionrelative:mobilegestioncegep\\daos\\departementrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{6B438D16-04BF-4CBA-A965-3FE5680C49CA}|MobileGestionCegep\\MobileGestionCegep.csproj|c:\\users\\louan\\documents\\mobilegestioncegep\\mobilegestioncegep\\vues\\departementdetailsactivity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{6B438D16-04BF-4CBA-A965-3FE5680C49CA}|MobileGestionCegep\\MobileGestionCegep.csproj|solutionrelative:mobilegestioncegep\\vues\\departementdetailsactivity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6B438D16-04BF-4CBA-A965-3FE5680C49CA}|MobileGestionCegep\\MobileGestionCegep.csproj|c:\\users\\louan\\documents\\mobilegestioncegep\\mobilegestioncegep\\controleurs\\cegepcontroleur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6B438D16-04BF-4CBA-A965-3FE5680C49CA}|MobileGestionCegep\\MobileGestionCegep.csproj|solutionrelative:mobilegestioncegep\\controleurs\\cegepcontroleur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{6B438D16-04BF-4CBA-A965-3FE5680C49CA}|MobileGestionCegep\\MobileGestionCegep.csproj|c:\\users\\louan\\documents\\mobilegestioncegep\\mobilegestioncegep\\vues\\cegepdetailsactivity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{6B438D16-04BF-4CBA-A965-3FE5680C49CA}|MobileGestionCegep\\MobileGestionCegep.csproj|solutionrelative:mobilegestioncegep\\vues\\cegepdetailsactivity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B438D16-04BF-4CBA-A965-3FE5680C49CA}|MobileGestionCegep\\MobileGestionCegep.csproj|c:\\users\\louan\\documents\\mobilegestioncegep\\mobilegestioncegep\\utils\\dialoguesutils.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B438D16-04BF-4CBA-A965-3FE5680C49CA}|MobileGestionCegep\\MobileGestionCegep.csproj|solutionrelative:mobilegestioncegep\\utils\\dialoguesutils.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B438D16-04BF-4CBA-A965-3FE5680C49CA}|MobileGestionCegep\\MobileGestionCegep.csproj|c:\\users\\louan\\documents\\mobilegestioncegep\\mobilegestioncegep\\controleurs\\cegepcontroleur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B438D16-04BF-4CBA-A965-3FE5680C49CA}|MobileGestionCegep\\MobileGestionCegep.csproj|solutionrelative:mobilegestioncegep\\controleurs\\cegepcontroleur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -22,7 +34,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 14,
+          "SelectedChildIndex": 13,
           "Children": [
             {
               "$type": "Bookmark",
@@ -78,40 +90,81 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "CegepDetailsActivity.cs",
-              "DocumentMoniker": "C:\\Users\\louan\\Documents\\MobileGestionCegep\\MobileGestionCegep\\Vues\\CegepDetailsActivity.cs",
-              "RelativeDocumentMoniker": "MobileGestionCegep\\Vues\\CegepDetailsActivity.cs",
-              "ToolTip": "C:\\Users\\louan\\Documents\\MobileGestionCegep\\MobileGestionCegep\\Vues\\CegepDetailsActivity.cs",
-              "RelativeToolTip": "MobileGestionCegep\\Vues\\CegepDetailsActivity.cs",
-              "ViewState": "AgIAAIoAAAAAAAAAAAAowGwAAAANAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-14T14:21:52.182Z"
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "DepartementDetailsActivity.cs",
-              "DocumentMoniker": "C:\\Users\\louan\\Documents\\MobileGestionCegep\\MobileGestionCegep\\Vues\\DepartementDetailsActivity.cs",
-              "RelativeDocumentMoniker": "MobileGestionCegep\\Vues\\DepartementDetailsActivity.cs",
-              "ToolTip": "C:\\Users\\louan\\Documents\\MobileGestionCegep\\MobileGestionCegep\\Vues\\DepartementDetailsActivity.cs",
-              "RelativeToolTip": "MobileGestionCegep\\Vues\\DepartementDetailsActivity.cs",
-              "ViewState": "AgIAAGUAAAAAAAAAAAAUwHAAAABsAAAAAAAAAA==",
+              "Title": "CegepRepository.cs",
+              "DocumentMoniker": "C:\\Users\\louan\\Documents\\MobileGestionCegep\\MobileGestionCegep\\DAOs\\CegepRepository.cs",
+              "RelativeDocumentMoniker": "MobileGestionCegep\\DAOs\\CegepRepository.cs",
+              "ToolTip": "C:\\Users\\louan\\Documents\\MobileGestionCegep\\MobileGestionCegep\\DAOs\\CegepRepository.cs",
+              "RelativeToolTip": "MobileGestionCegep\\DAOs\\CegepRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAASAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-14T13:44:22.181Z",
+              "WhenOpened": "2025-11-17T20:38:29.276Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "DepartementRepository.cs",
+              "DocumentMoniker": "C:\\Users\\louan\\Documents\\MobileGestionCegep\\MobileGestionCegep\\DAOs\\DepartementRepository.cs",
+              "RelativeDocumentMoniker": "MobileGestionCegep\\DAOs\\DepartementRepository.cs",
+              "ToolTip": "C:\\Users\\louan\\Documents\\MobileGestionCegep\\MobileGestionCegep\\DAOs\\DepartementRepository.cs",
+              "RelativeToolTip": "MobileGestionCegep\\DAOs\\DepartementRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T20:38:26.025Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DepartementDetailsActivity.cs",
+              "DocumentMoniker": "C:\\Users\\louan\\Documents\\MobileGestionCegep\\MobileGestionCegep\\Vues\\DepartementDetailsActivity.cs",
+              "RelativeDocumentMoniker": "MobileGestionCegep\\Vues\\DepartementDetailsActivity.cs",
+              "ToolTip": "C:\\Users\\louan\\Documents\\MobileGestionCegep\\MobileGestionCegep\\Vues\\DepartementDetailsActivity.cs",
+              "RelativeToolTip": "MobileGestionCegep\\Vues\\DepartementDetailsActivity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHIAAAByAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T20:35:28.462Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DialoguesUtils.cs",
+              "DocumentMoniker": "C:\\Users\\louan\\Documents\\MobileGestionCegep\\MobileGestionCegep\\Utils\\DialoguesUtils.cs",
+              "RelativeDocumentMoniker": "MobileGestionCegep\\Utils\\DialoguesUtils.cs",
+              "ToolTip": "C:\\Users\\louan\\Documents\\MobileGestionCegep\\MobileGestionCegep\\Utils\\DialoguesUtils.cs",
+              "RelativeToolTip": "MobileGestionCegep\\Utils\\DialoguesUtils.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T20:27:27.693Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CegepDetailsActivity.cs",
+              "DocumentMoniker": "C:\\Users\\louan\\Documents\\MobileGestionCegep\\MobileGestionCegep\\Vues\\CegepDetailsActivity.cs",
+              "RelativeDocumentMoniker": "MobileGestionCegep\\Vues\\CegepDetailsActivity.cs",
+              "ToolTip": "C:\\Users\\louan\\Documents\\MobileGestionCegep\\MobileGestionCegep\\Vues\\CegepDetailsActivity.cs",
+              "RelativeToolTip": "MobileGestionCegep\\Vues\\CegepDetailsActivity.cs",
+              "ViewState": "AgIAAIEAAAAAAAAAAAAowJMAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T14:21:52.182Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
               "Title": "CegepControleur.cs",
               "DocumentMoniker": "C:\\Users\\louan\\Documents\\MobileGestionCegep\\MobileGestionCegep\\Controleurs\\CegepControleur.cs",
               "RelativeDocumentMoniker": "MobileGestionCegep\\Controleurs\\CegepControleur.cs",
               "ToolTip": "C:\\Users\\louan\\Documents\\MobileGestionCegep\\MobileGestionCegep\\Controleurs\\CegepControleur.cs",
               "RelativeToolTip": "MobileGestionCegep\\Controleurs\\CegepControleur.cs",
-              "ViewState": "AgIAAMEAAAAAAAAAAAAowAcAAAAmAAAAAAAAAA==",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAwAAAAgAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-10T21:02:46.806Z"
+              "WhenOpened": "2025-11-10T21:02:46.806Z",
+              "EditorCaption": ""
             }
           ]
         }

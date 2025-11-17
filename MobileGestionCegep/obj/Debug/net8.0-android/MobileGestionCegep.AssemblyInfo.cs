@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MobileGestionCegep")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0+ebe1e81c7fea68f201260280efc822ead9325e69")]
 [assembly: System.Reflection.AssemblyProductAttribute("MobileGestionCegep")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MobileGestionCegep")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

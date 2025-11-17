@@ -320,3 +320,6 @@ C:\Users\louan\Documents\MobileGestionCegep\MobileGestionCegep\obj\Debug\net8.0-
 C:\Users\louan\Documents\MobileGestionCegep\MobileGestionCegep\obj\Debug\net8.0-android\stamp\_ResolveLibraryProjectImports.stamp
 C:\Users\louan\Documents\MobileGestionCegep\MobileGestionCegep\obj\Debug\net8.0-android\res\layout\departementdetails_activity.xml
 C:\Users\louan\Documents\MobileGestionCegep\MobileGestionCegep\obj\Debug\net8.0-android\res\layout\listedepartementitem.xml
+C:\Users\louan\Documents\MobileGestionCegep\MobileGestionCegep\obj\Debug\net8.0-android\MobileGestionCegep.sourcelink.json
+C:\Users\louan\Documents\MobileGestionCegep\MobileGestionCegep\obj\Debug\net8.0-android\res\menu\departementdetails_activitymenu.xml
+C:\Users\louan\Documents\MobileGestionCegep\MobileGestionCegep\obj\Debug\net8.0-android\android\src\crc6448bd4e9718b450a3\DepartementDetailsActivity.java
